@@ -9,6 +9,18 @@
     "geom:bbox":"90.90348,27.47899,90.90348,27.47899",
     "geom:latitude":27.47899,
     "geom:longitude":90.90348,
+    "gn:admin1_code":"00",
+    "gn:asciiname":"Shingkhar",
+    "gn:country_code":"BT",
+    "gn:dem":3147,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":8430201,
+    "gn:latitude":27.47899,
+    "gn:longitude":90.90348,
+    "gn:modification_date":"2012-12-07",
+    "gn:name":"Shingkhar",
+    "gn:timezone":"Asia/Thimphu",
     "iso:country":"BT",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747693 (Ura), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 8430201: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/8430201"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895012882,
-    "wof:lastmodified":1795735170,
+    "wof:lastmodified":1795932386,
     "wof:name":"Shingkhar",
     "wof:parent_id":1108747693,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"89.00602,26.94849,89.00602,26.94849",
     "geom:latitude":26.94849,
     "geom:longitude":89.00602,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Ugentse",
+    "gn:country_code":"BT",
+    "gn:dem":454,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":12719990,
+    "gn:latitude":26.94849,
+    "gn:longitude":89.00602,
+    "gn:modification_date":"2024-02-07",
+    "gn:name":"Ugentse",
+    "gn:timezone":"Asia/Thimphu",
     "iso:country":"BT",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747689 (Ugentse), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12719990: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12719990"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895012887,
-    "wof:lastmodified":1795735170,
+    "wof:lastmodified":1795932386,
     "wof:name":"Ugentse",
     "wof:parent_id":1108747689,
     "wof:placetype":"locality",

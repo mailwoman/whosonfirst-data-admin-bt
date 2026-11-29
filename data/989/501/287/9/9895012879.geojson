@@ -9,6 +9,18 @@
     "geom:bbox":"89.21667,27.01667,89.21667,27.01667",
     "geom:latitude":27.01667,
     "geom:longitude":89.21667,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Dorokha",
+    "gn:country_code":"BT",
+    "gn:dem":652,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":1337362,
+    "gn:latitude":27.01667,
+    "gn:longitude":89.21667,
+    "gn:modification_date":"2012-01-19",
+    "gn:name":"Dorokha",
+    "gn:timezone":"Asia/Thimphu",
     "iso:country":"BT",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747345 (Dorokha), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1337362: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1337362"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895012879,
-    "wof:lastmodified":1795735170,
+    "wof:lastmodified":1795932386,
     "wof:name":"Dorokha",
     "wof:parent_id":1108747345,
     "wof:placetype":"locality",
