@@ -9,7 +9,19 @@
     "geom:bbox":"90.91667,27.41667,90.91667,27.41667",
     "geom:latitude":27.41667,
     "geom:longitude":90.91667,
+    "gn:admin1_code":"05",
+    "gn:asciiname":"Ura",
+    "gn:country_code":"BT",
+    "gn:dem":3648,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":1252401,
+    "gn:latitude":27.41667,
+    "gn:longitude":90.91667,
+    "gn:modification_date":"2026-04-16",
+    "gn:name":"Ura",
     "gn:population":2288,
+    "gn:timezone":"Asia/Thimphu",
     "iso:country":"BT",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747693 (Ura), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1252401: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1252401"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895012872,
-    "wof:lastmodified":1795735170,
+    "wof:lastmodified":1795932386,
     "wof:name":"Ura",
     "wof:parent_id":1108747693,
     "wof:placetype":"locality",
