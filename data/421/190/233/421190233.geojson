@@ -14,6 +14,13 @@
     "lbl:longitude":89.636102,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 1252416: \"Thimphu\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/1252416"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_approximate":1,
     "mz:is_current":1,
@@ -533,6 +540,7 @@
         85632171
     ],
     "wof:concordances":{
+        "gn:id":1252416,
         "gp:id":1887896,
         "qs_pg:id":1119091,
         "wd:id":"Q9270"
@@ -553,7 +561,7 @@
         }
     ],
     "wof:id":421190233,
-    "wof:lastmodified":1690863605,
+    "wof:lastmodified":1796066469,
     "wof:name":"Thimphu",
     "wof:parent_id":1108747289,
     "wof:placetype":"locality",
